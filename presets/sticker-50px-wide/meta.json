@@ -1,0 +1,28 @@
+{
+  "id": "sticker-50px-wide",
+  "language": "zh-CN",
+  "title": "宽 50 像素的小表情包",
+  "description": "把图片转换成宽 50 像素的 PNG，高度按原比例缩放，适合做小表情包。比 50 像素窄的图片保持原尺寸，不会放大。透明背景会保留。文件名与原图相同，保存在原图旁边；已有同名文件时会自动加编号。",
+  "author": "kiruabi",
+  "tags": [
+    "images",
+    "resize",
+    "transparency"
+  ],
+  "languages": [
+    "zh-CN"
+  ],
+  "kinds": [
+    "convert"
+  ],
+  "formats": {
+    "from": [],
+    "to": [
+      "png"
+    ]
+  },
+  "minVersion": "2.5.0",
+  "warnings": [],
+  "discussion": null,
+  "license": "CC0-1.0"
+}
