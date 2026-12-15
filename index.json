@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-18T20:13:01Z",
+  "generated": "2026-12-15T10:33:01Z",
   "presets": [
     {
       "id": "convert-multi-format-files-to-a4-pdf-merge",
@@ -517,6 +517,60 @@
       },
       "preset": "presets/instagram-4-5-white-frame/preset.json",
       "sha256": "4c722fc600c6e4af557440aeb91dd953061548689e026b8360e7d26a952fb33c",
+      "stats": {
+        "likes": 0,
+        "comments": 0,
+        "downloads": 0,
+        "hot": 0.0,
+        "best": {
+          "day": 0,
+          "week": 0,
+          "month": 0,
+          "year": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "id": "jpg-under-300-kb",
+      "language": "en",
+      "title": "JPG up to 300 KB",
+      "description": "Turns pictures into JPG files of at most 300 KB, for upload forms with a size limit. The long edge is at most 2048 px (smaller pictures keep their size). Quality starts at 75 and goes down only when the file is still too big, then the picture gets smaller. Transparent areas turn white and metadata is removed. Saved next to the original as name_300kb.jpg.",
+      "author": "amansutarss",
+      "tags": [
+        "images",
+        "compress",
+        "resize"
+      ],
+      "languages": [
+        "en"
+      ],
+      "kinds": [
+        "convert"
+      ],
+      "formats": {
+        "from": [],
+        "to": [
+          "jpg"
+        ]
+      },
+      "minVersion": "2.5.0",
+      "warnings": [
+        {
+          "code": "strips_metadata",
+          "severity": "info"
+        }
+      ],
+      "created": "2026-12-15T10:04:24Z",
+      "updated": "2026-12-15T10:04:24Z",
+      "discussion": 24,
+      "license": "CC0-1.0",
+      "images": [
+        "presets/jpg-under-300-kb/images/1.webp"
+      ],
+      "thumb": "presets/jpg-under-300-kb/images/1-thumb.webp",
+      "preset": "presets/jpg-under-300-kb/preset.json",
+      "sha256": "147f60c68294899aa479c97bf34aadf94dd3db429b0b20e03aab48cfeab21e2c",
       "stats": {
         "likes": 0,
         "comments": 0,
@@ -1963,6 +2017,55 @@
       },
       "preset": "presets/smallest-pdf-for-email/preset.json",
       "sha256": "6336aee2e742260b65dec47f8947aab0d397d1c80194a8dadc609c7b74d04876",
+      "stats": {
+        "likes": 0,
+        "comments": 0,
+        "downloads": 0,
+        "hot": 0.0,
+        "best": {
+          "day": 0,
+          "week": 0,
+          "month": 0,
+          "year": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "id": "sticker-50px-wide",
+      "language": "zh-CN",
+      "title": "宽 50 像素的小表情包",
+      "description": "把图片转换成宽 50 像素的 PNG，高度按原比例缩放，适合做小表情包。比 50 像素窄的图片保持原尺寸，不会放大。透明背景会保留。文件名与原图相同，保存在原图旁边；已有同名文件时会自动加编号。",
+      "author": "kiruabi",
+      "tags": [
+        "images",
+        "resize",
+        "transparency"
+      ],
+      "languages": [
+        "zh-CN"
+      ],
+      "kinds": [
+        "convert"
+      ],
+      "formats": {
+        "from": [],
+        "to": [
+          "png"
+        ]
+      },
+      "minVersion": "2.5.0",
+      "warnings": [],
+      "created": "2026-12-15T10:04:24Z",
+      "updated": "2026-12-15T10:04:24Z",
+      "discussion": 25,
+      "license": "CC0-1.0",
+      "images": [
+        "presets/sticker-50px-wide/images/1.webp"
+      ],
+      "thumb": "presets/sticker-50px-wide/images/1-thumb.webp",
+      "preset": "presets/sticker-50px-wide/preset.json",
+      "sha256": "f4ba71eee69da4957fa400bb85dbfa6db930a4654bfa7ed87f5f08aece1479de",
       "stats": {
         "likes": 0,
         "comments": 0,
