@@ -1,0 +1,33 @@
+{
+  "id": "jpg-under-300-kb",
+  "language": "en",
+  "title": "JPG up to 300 KB",
+  "description": "Turns pictures into JPG files of at most 300 KB, for upload forms with a size limit. The long edge is at most 2048 px (smaller pictures keep their size). Quality starts at 75 and goes down only when the file is still too big, then the picture gets smaller. Transparent areas turn white and metadata is removed. Saved next to the original as name_300kb.jpg.",
+  "author": "amansutarss",
+  "tags": [
+    "images",
+    "compress",
+    "resize"
+  ],
+  "languages": [
+    "en"
+  ],
+  "kinds": [
+    "convert"
+  ],
+  "formats": {
+    "from": [],
+    "to": [
+      "jpg"
+    ]
+  },
+  "minVersion": "2.5.0",
+  "warnings": [
+    {
+      "code": "strips_metadata",
+      "severity": "info"
+    }
+  ],
+  "discussion": null,
+  "license": "CC0-1.0"
+}
