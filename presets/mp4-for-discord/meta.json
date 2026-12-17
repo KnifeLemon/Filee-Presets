@@ -1,0 +1,29 @@
+{
+  "id": "mp4-for-discord",
+  "language": "en",
+  "title": "MP4 for Discord",
+  "description": "Shrinks down the size of a video so it can be sent on Discord without going over the free tier 20 MB limit.",
+  "author": "Tatto05",
+  "tags": [
+    "video",
+    "social",
+    "compress",
+    "quality"
+  ],
+  "languages": [
+    "en"
+  ],
+  "kinds": [
+    "convert"
+  ],
+  "formats": {
+    "from": [],
+    "to": [
+      "mp4"
+    ]
+  },
+  "minVersion": "2.7.0",
+  "warnings": [],
+  "discussion": null,
+  "license": "CC0-1.0"
+}
