@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-15T10:33:01Z",
+  "generated": "2026-12-21T10:16:09Z",
   "presets": [
     {
       "id": "convert-multi-format-files-to-a4-pdf-merge",
@@ -811,6 +811,58 @@
       },
       "preset": "presets/merge-into-a4-pdf-for-printing/preset.json",
       "sha256": "8d0c656bace5b64810523c55209e5d9e8057553567469a0151a61984e3080068",
+      "stats": {
+        "likes": 0,
+        "comments": 0,
+        "downloads": 0,
+        "hot": 0.0,
+        "best": {
+          "day": 0,
+          "week": 0,
+          "month": 0,
+          "year": 0,
+          "all": 0
+        }
+      }
+    },
+    {
+      "id": "mp4-for-discord",
+      "language": "en",
+      "title": "MP4 for Discord",
+      "description": "Shrinks down the size of a video so it can be sent on Discord without going over the free tier 20 MB limit.",
+      "author": "Tatto05",
+      "tags": [
+        "video",
+        "social",
+        "compress",
+        "quality"
+      ],
+      "languages": [
+        "en"
+      ],
+      "kinds": [
+        "convert"
+      ],
+      "formats": {
+        "from": [],
+        "to": [
+          "mp4"
+        ]
+      },
+      "minVersion": "2.7.0",
+      "warnings": [],
+      "created": "2026-12-17T22:03:47Z",
+      "updated": "2026-12-17T22:03:47Z",
+      "discussion": 28,
+      "license": "CC0-1.0",
+      "images": [
+        "presets/mp4-for-discord/images/1.webp",
+        "presets/mp4-for-discord/images/2.webp",
+        "presets/mp4-for-discord/images/3.webp"
+      ],
+      "thumb": "presets/mp4-for-discord/images/1-thumb.webp",
+      "preset": "presets/mp4-for-discord/preset.json",
+      "sha256": "9fcc7f3d4fa0fd9bbfaaf08cd616fe874df8ce8d632eda7b6f378687f1ee83a7",
       "stats": {
         "likes": 0,
         "comments": 0,
